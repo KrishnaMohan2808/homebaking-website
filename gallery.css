@@ -1,0 +1,156 @@
+/* ===== Gallery Page Styles ===== */
+
+/* Reuse page-header from cakes.css */
+.page-header {
+  padding: 8rem 0 4rem;
+  text-align: center;
+  background: linear-gradient(135deg, var(--clr-pink-light), var(--clr-cream), var(--clr-beige));
+}
+
+.page-header h1 { margin-bottom: 0.5rem; }
+.page-header .section-desc { margin-bottom: 0; }
+
+/* Gallery Section */
+.gallery-section {
+  padding: 3rem 0 5rem;
+  background: var(--clr-cream);
+}
+
+.gallery-filter {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 2.5rem;
+}
+
+.filter-btn {
+  padding: 0.6rem 1.5rem;
+  border-radius: 50px;
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  background: var(--clr-white);
+  color: var(--clr-text-light);
+  border: 2px solid transparent;
+  transition: var(--transition);
+  cursor: pointer;
+}
+
+.filter-btn:hover { border-color: var(--clr-rose); color: var(--clr-rose); }
+.filter-btn.active { background: var(--clr-rose); color: var(--clr-white); border-color: var(--clr-rose); }
+
+/* Masonry-style Grid */
+.gallery-grid {
+  columns: 3;
+  column-gap: 1.25rem;
+}
+
+.gallery-item {
+  break-inside: avoid;
+  margin-bottom: 1.25rem;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.gallery-item:hover {
+  transform: scale(1.02);
+}
+
+.gallery-item img {
+  width: 100%;
+  display: block;
+  transition: var(--transition-slow);
+}
+
+.gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+.gallery-item-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(92,64,51,0.7) 0%, transparent 60%);
+  opacity: 0;
+  transition: var(--transition);
+  display: flex;
+  align-items: flex-end;
+  padding: 1.25rem;
+}
+
+.gallery-item:hover .gallery-item-overlay {
+  opacity: 1;
+}
+
+.gallery-item-overlay span {
+  color: white;
+  font-family: var(--ff-heading);
+  font-size: var(--fs-sm);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Instagram Section */
+.instagram-section {
+  background: var(--clr-white);
+  padding: 5rem 0;
+}
+
+.insta-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.insta-item {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+.insta-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: var(--transition-slow);
+}
+
+.insta-item:hover img {
+  transform: scale(1.1);
+}
+
+.insta-item::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(212,131,143,0);
+  transition: var(--transition);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.insta-item:hover::after {
+  background: rgba(212,131,143,0.3);
+}
+
+.featured-cta {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .gallery-grid { columns: 2; }
+  .insta-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 576px) {
+  .gallery-grid { columns: 1; }
+  .insta-grid { grid-template-columns: repeat(2, 1fr); }
+}

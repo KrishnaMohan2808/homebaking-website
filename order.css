@@ -1,0 +1,162 @@
+/* ===== Order Page Styles ===== */
+
+.page-header {
+  padding: 8rem 0 4rem;
+  text-align: center;
+  background: linear-gradient(135deg, var(--clr-pink-light), var(--clr-cream), var(--clr-beige));
+}
+
+.page-header h1 { margin-bottom: 0.5rem; }
+.page-header .section-desc { margin-bottom: 0; }
+
+/* Order Section */
+.order-section {
+  padding: 4rem 0 5rem;
+  background: var(--clr-cream);
+}
+
+.order-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+/* Order Form */
+.order-form-wrap {
+  background: var(--clr-white);
+  padding: 2.5rem;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.order-form-wrap h3 {
+  font-family: var(--ff-heading);
+  color: var(--clr-brown-dark);
+  margin-bottom: 0.25rem;
+}
+
+.form-intro {
+  font-size: var(--fs-sm);
+  color: var(--clr-text-light);
+  margin-bottom: 1.5rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.btn-block {
+  width: 100%;
+  justify-content: center;
+  padding: 1rem;
+  font-size: var(--fs-base);
+  margin-top: 0.5rem;
+}
+
+/* Builder Card */
+.builder-card {
+  background: var(--clr-white);
+  padding: 2rem;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 1.5rem;
+  border: 2px solid var(--clr-pink);
+}
+
+.builder-card h3 {
+  font-family: var(--ff-heading);
+  color: var(--clr-brown-dark);
+  margin-bottom: 0.25rem;
+  font-size: var(--fs-lg);
+}
+
+.builder-card > p {
+  font-size: var(--fs-sm);
+  color: var(--clr-text-light);
+  margin-bottom: 1.25rem;
+}
+
+.builder-price-display {
+  background: linear-gradient(135deg, var(--clr-pink-light), var(--clr-cream));
+  padding: 1.25rem;
+  border-radius: var(--radius-sm);
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.builder-price-label {
+  display: block;
+  font-size: var(--fs-xs);
+  color: var(--clr-text-light);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.25rem;
+}
+
+.builder-price {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-3xl);
+  font-weight: 700;
+  color: var(--clr-rose);
+}
+
+/* Info Cards */
+.order-info-card {
+  background: var(--clr-white);
+  padding: 1.5rem;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 1.5rem;
+}
+
+.order-info-card h4 {
+  margin-bottom: 0.5rem;
+}
+
+.order-info-card p {
+  font-size: var(--fs-sm);
+  color: var(--clr-text-light);
+  margin-bottom: 0.75rem;
+}
+
+.info-phone {
+  display: block;
+  font-family: var(--ff-heading);
+  font-size: var(--fs-xl);
+  color: var(--clr-rose);
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+
+.btn-sm {
+  padding: 0.5rem 1.25rem;
+  font-size: var(--fs-xs);
+}
+
+.info-list {
+  list-style: none;
+}
+
+.info-list li {
+  font-size: var(--fs-sm);
+  color: var(--clr-text-light);
+  padding: 0.3rem 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .order-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .order-form-wrap {
+    padding: 1.5rem;
+  }
+}
